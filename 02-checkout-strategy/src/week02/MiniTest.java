@@ -1,3 +1,5 @@
+package week02;
+
 /**
  * Test manual seadanya, tanpa library.
  * Tujuannya hanya membuktikan klaim slide 13: "each rule can be tested alone".

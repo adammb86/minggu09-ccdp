@@ -1,3 +1,5 @@
+package week03;
+
 import behavioral.CheckoutServiceAfter;
 import behavioral.CheckoutServiceBefore;
 import behavioral.LoyaltyListener;

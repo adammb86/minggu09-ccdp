@@ -8,6 +8,11 @@ catatan slide 16–18: minggu ini yang dibahas keluarganya, nama patternnya ming
 
 ## Cara menjalankan
 
+**IntelliJ IDEA:** buka folder `03-three-families`, jalankan `week03.Main`.
+Lihat [BUKA_DI_INTELLIJ.md](../BUKA_DI_INTELLIJ.md) untuk langkah detail.
+
+**Terminal:**
+
 ```sh
 ./run.sh
 ```

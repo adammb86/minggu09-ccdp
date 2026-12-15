@@ -1,3 +1,5 @@
+package week05;
+
 import after.PencetakLabel;
 import after.PencetakLabelPalsu;
 import after.PencetakLabelVendor;

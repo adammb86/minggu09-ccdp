@@ -10,6 +10,11 @@ Satu kotak di diagram = satu class. Empat panah = empat cara class terhubung, da
 
 ## Cara menjalankan
 
+**IntelliJ IDEA:** buka folder `01-class-diagram-to-code`, jalankan `week01.Main`.
+Lihat [BUKA_DI_INTELLIJ.md](../BUKA_DI_INTELLIJ.md) untuk langkah detail.
+
+**Terminal:**
+
 ```sh
 ./run.sh
 ```

@@ -13,6 +13,11 @@ Karena mengikuti soal tugas, identifier di project ini memakai Bahasa Indonesia
 
 ## Cara menjalankan
 
+**IntelliJ IDEA:** buka folder `05-library-reflection`, jalankan `week05.Main`.
+Lihat [BUKA_DI_INTELLIJ.md](../BUKA_DI_INTELLIJ.md) untuk langkah detail.
+
+**Terminal:**
+
 ```sh
 ./run.sh
 ```

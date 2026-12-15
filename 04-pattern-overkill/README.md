@@ -8,6 +8,11 @@ Dua desain menghitungnya, dengan hasil yang persis sama.
 
 ## Cara menjalankan
 
+**IntelliJ IDEA:** buka folder `04-pattern-overkill`, jalankan `week04.Main`.
+Lihat [BUKA_DI_INTELLIJ.md](../BUKA_DI_INTELLIJ.md) untuk langkah detail.
+
+**Terminal:**
+
 ```sh
 ./run.sh
 ```

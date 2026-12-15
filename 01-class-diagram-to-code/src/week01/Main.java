@@ -1,3 +1,5 @@
+package week01;
+
 import shop.Cart;
 import shop.CheckoutService;
 import shop.DiscountStrategy;

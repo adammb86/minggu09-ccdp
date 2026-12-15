@@ -9,6 +9,11 @@ langsung di terminal.
 
 ## Cara menjalankan
 
+**IntelliJ IDEA:** buka folder `02-checkout-strategy`, jalankan `week02.Main`.
+Lihat [BUKA_DI_INTELLIJ.md](../BUKA_DI_INTELLIJ.md) untuk langkah detail.
+
+**Terminal:**
+
 ```sh
 ./run.sh
 ```

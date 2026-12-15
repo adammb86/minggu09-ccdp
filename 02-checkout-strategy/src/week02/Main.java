@@ -1,3 +1,5 @@
+package week02;
+
 import shop.Cart;
 import shop.Item;
 import shop.Rupiah;

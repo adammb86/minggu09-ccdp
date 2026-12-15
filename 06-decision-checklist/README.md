@@ -5,6 +5,11 @@
 
 ## Cara menjalankan
 
+**IntelliJ IDEA:** buka folder `06-decision-checklist`, jalankan `week06.Main`.
+Lihat [BUKA_DI_INTELLIJ.md](../BUKA_DI_INTELLIJ.md) untuk langkah detail.
+
+**Terminal:**
+
 ```sh
 ./run.sh
 ```

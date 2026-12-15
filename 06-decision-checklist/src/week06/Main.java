@@ -1,3 +1,5 @@
+package week06;
+
 import checklist.PatternChecklist;
 import checklist.Proposal;
 import checklist.Verdict;
